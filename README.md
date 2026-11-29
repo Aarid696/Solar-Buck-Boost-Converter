@@ -44,3 +44,4 @@ Further work includes:
 - **Department:** Electrical Engineering
 - **Institution:** National Institute of Technology Raipur
 - **Supervisor:** Dr Swapnajit Pattnaik
+- **Contributors:** Akash Patel, Paila Likhitha, Himanshu Agrawal, Rama Kant Yadav, Monish Dongre
